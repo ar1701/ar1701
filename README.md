@@ -28,7 +28,7 @@ const ayush = {
     achievements: ["Team INDIA @ European Rover Challenge 2024"],
     learning: ["ROS", "Advanced DSA", "Vue.js", "System Design"],
     interests: ["Open Source", "Robotics", "Movies", "Cricket", "Books"],
-    goals2024: "Contribute to Major Open Source Projects & Master System Design"
+    goals2025: "Contribute to Major Open Source Projects & Master System Design"
 };
 ```
 
