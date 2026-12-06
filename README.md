@@ -24,11 +24,11 @@
 const ayush = {
     pronouns: "He" | "Him",
     location: "India",
-    current: ["Full Stack Development", "AI-Powered Diet Planning Chatbot"],
+    current: ["Contact me for more details"],
     achievements: ["Team INDIA @ European Rover Challenge 2024"],
-    learning: ["ROS", "Advanced DSA", "Vue.js", "System Design"],
+    learning: ["life skills with technology"],
     interests: ["Open Source", "Robotics", "Movies", "Cricket", "Books"],
-    goals2025: "Contribute to Major Open Source Projects & Master System Design"
+    goalsTillInfinity: "Transform myself into a better human being"
 };
 ```
 
