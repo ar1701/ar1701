@@ -1,6 +1,7 @@
 
 # <div align="center">
-<div align="center">👋 Hi, I'm AYUSH RAJ (<a href="https://ayushrajj.vercel.app/">Portfolio</a>)</div>  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=40&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&height=70&lines=%F0%9F%91%8B+Hi%2C+Myself+AYUSH+RAJ;%F0%9F%92%BB+Full+Stack+Developer;%F0%9F%A4%96+AI/ML+Engineer" alt="Typing SVG" />
+<div align="center">👋 Hi, I'm AYUSH RAJ (<a href="https://ayushrajj.vercel.app/">Portfolio</a>)</div>  
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=40&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&height=70&lines=%F0%9F%91%8B+Hi%2C+Myself+AYUSH+RAJ;%F0%9F%92%BB+Full+Stack+Developer;%F0%9F%A4%96+AI/ML+Engineer" alt="Typing SVG" />
 </div>
 
 <div>
