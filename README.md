@@ -1,7 +1,7 @@
 
 # <div align="center">
   # <div align="center">👋 Hi, I'm AYUSH RAJ</div>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=40&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&height=70&lines=%F0%9F%91%8B+Hi%2C+Myself+AYUSH+RAJ;%F0%9F%92%BB+Full+Stack+Developer;%F0%9F%A4%96+Robotics+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=40&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&height=70&lines=%F0%9F%91%8B+Hi%2C+Myself+AYUSH+RAJ;%F0%9F%92%BB+Full+Stack+Developer;%F0%9F%A4%96+AI/ML+Engineer" alt="Typing SVG" />
 </div>
 
 <div>
@@ -24,10 +24,10 @@
 const ayush = {
     pronouns: "He" | "Him",
     location: "India",
-    current: ["Contact me for more details"],
+    current: ["Software Engineer @ IBM, India"],
     achievements: ["Team INDIA @ European Rover Challenge 2024"],
-    learning: ["life skills with technology"],
-    interests: ["Open Source", "Robotics", "Movies", "Cricket", "Books"],
+    learning: ["Evolution"],
+    interests: ["Open Source", "AI/ML", "Robotics", "Movies", "Cricket", "Books"],
     goalsTillInfinity: "Transform myself into a better human being"
 };
 ```
@@ -97,11 +97,6 @@ const ayush = {
   <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ar1701&theme=github-dark-blue&hide_border=true&stroke=2F81F7&ring=2F81F7&fire=2F81F7&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9" />
 </div>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ar1701&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" width="100%" />
-</div>
 
 ## 📈 Contribution Graph
 
